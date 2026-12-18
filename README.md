@@ -17,7 +17,7 @@ can use hide=glsl,js
 -->
 ##  👋Who am i
 
-<img width="50%" align="right" src="https://github.com/huige233/huige233/blob/main/metrics.plugin.isocalendar.fullyear.svg/" />
+<img width="50%" align="right" alt="全年贡献日历" src="https://raw.githubusercontent.com/huige233/huige233/main/metrics.plugin.isocalendar.fullyear.svg" />
 
 - 一般路过
 - 擅长 ctrl+c 和 ctrl+v
@@ -38,9 +38,9 @@ can use hide=glsl,js
 [赞助我(？](https://ifdian.net/a/huige)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="[github-snake-dark.svg](https://github.com/huige233/huige233/blob/output/github-contribution-grid-snake-dark.svg)">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/huige233/huige233/blob/output/github-contribution-grid-snake.svg">
-  <img alt="github-snake" src="[github-snake.svg](https://github.com/huige233/huige233/blob/output/github-contribution-grid-snake.svg)">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/huige233/huige233/output/whale-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/huige233/huige233/output/whale-light.svg">
+  <img alt="肥鱼和 Claude 娘吃掉 GitHub 贡献格" src="https://raw.githubusercontent.com/huige233/huige233/output/whale-light.svg">
 </picture>
 
 ![a](https://github.com/huige233/image_use/blob/master/otheruse_image/h7kfm-srvil.joka60z9am0.gif)
